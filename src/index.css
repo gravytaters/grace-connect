@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream-50: #fdf8f0;
+  --color-cream-100: #faf0dc;
+  --color-cream-200: #f4e0b8;
+  --color-cream-300: #eccb8a;
+  --color-sage-50: #f3f7f3;
+  --color-sage-100: #e4ede4;
+  --color-sage-200: #c7dac7;
+  --color-sage-300: #9dbf9d;
+  --color-sage-400: #6e9f6e;
+  --color-sage-500: #4d804d;
+  --color-sage-600: #3a6b3a;
+  --color-terracotta-50: #fdf4f0;
+  --color-terracotta-100: #fae5db;
+  --color-terracotta-200: #f4c5b0;
+  --color-terracotta-300: #e89878;
+  --color-terracotta-400: #d8694a;
+  --color-terracotta-500: #c2472a;
+  --color-terracotta-600: #a33820;
+  --color-stone-50: #faf9f7;
+  --color-stone-100: #f2f0ec;
+  --color-stone-200: #e4e0d8;
+  --color-stone-300: #cdc7bb;
+  --color-stone-400: #a89e8e;
+  --color-stone-500: #7d7265;
+  --color-stone-600: #5c5248;
+  --color-stone-700: #3f392f;
+  --color-stone-800: #2a251e;
+  --color-stone-900: #1a1712;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: var(--color-cream-50);
+  color: var(--color-stone-800);
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
